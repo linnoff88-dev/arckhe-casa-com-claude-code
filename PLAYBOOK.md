@@ -14,7 +14,7 @@ Pedido em português → proposta em YAML → triagem local → revisão humana
 
 ## Da pasta vazia à primeira conferência
 
-1. 🧠 Crie a cópia. Rode `git clone https://github.com/inematds/casa-com-claude-code.git` e `cd casa-com-claude-code`. Se preferir, baixe o ZIP no botão Code do GitHub e abra o terminal na pasta extraída. Confira com `ls config` → quatro arquivos YAML.
+1. 🧠 Crie a cópia. Rode `git clone https://github.com/linnoff88-dev/arckhe-casa-com-claude-code.git` e `cd casa-com-claude-code`. Se preferir, baixe o ZIP no botão Code do GitHub e abra o terminal na pasta extraída. Confira com `ls config` → quatro arquivos YAML.
 2. ⚙️ Prepare o Python. Rode `python3 -m venv .venv`, `. .venv/bin/activate` e `python -m pip install 'PyYAML>=6,<7'`. Confira `python -c 'import yaml; print(yaml.__version__)'` → versão 6.
 3. 🤖 Se quiser gerar propostas, instale o [Claude Code](https://code.claude.com/docs/en/quickstart), abra-o na pasta e entre pela assinatura. Para o exercício rode `claude -p --tools '' < bancada/PEDIDOS.md > novas-propostas.yaml`, usando a assinatura e sem chaves de API no ambiente. Use apenas o documento YAML caso a resposta tenha cercas Markdown. Confira se o arquivo contém seis itens com alias e ações. O pedido medido original está em `bancada/PEDIDO-MEDIDO.md`.
 4. ⚙️ Se gerou novas propostas, rode `python conferir.py novas-propostas.yaml` → um resultado por item, código 0 se todos passam ou 1 se algum for barrado. Para repetir a medição, rode `python conferir.py bancada/propostas.yaml` → cinco passaram, uma barrada, código 1. Rode `python conferir.py config/automacoes.yaml` → cinco passaram, zero barradas, código 0.

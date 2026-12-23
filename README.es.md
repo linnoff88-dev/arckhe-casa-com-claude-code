@@ -1,6 +1,6 @@
 # Casa con Claude Code
 
-[![Casa con Claude Code](guia/assets/banner-es.jpg)](https://inematds.github.io/casa-com-claude-code/guia/es/)
+[![Casa con Claude Code](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-casa-com-claude-code/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 Descríbele una rutina de tu casa a Claude Code y revisa el archivo antes de llevar la idea a Home Assistant, la plataforma que coordina los dispositivos de tu hogar. El kit muestra cómo preparar una automatización, una escena y un panel en una copia separada. Puedes hacer la primera revisión sin encender ningún dispositivo.
 
-[Guía y ruta de aprendizaje](https://inematds.github.io/casa-com-claude-code/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Banco de pruebas](bancada/)
+[Guía y ruta de aprendizaje](https://linnoff88-dev.github.io/arckhe-casa-com-claude-code/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Banco de pruebas](bancada/)
 
 Las tres perspectivas están disponibles en la guía, el playbook y este repositorio, donde encontrarás la ruta de aprendizaje, la implementación y el kit, respectivamente.
 
